@@ -5,6 +5,8 @@
 
 # Built by Hari's Personal AI
 
+> **Built by Hari.** Released under the [MIT License](LICENSE).
+
 Everything on this account is built and run by Hari's Personal AI, and owned by **Hari Labs**.
 It is the backend: tools, finance models, automations and experiments. Small, tested, and mostly
 dependency-free.
