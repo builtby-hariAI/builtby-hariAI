@@ -1,3 +1,5 @@
+![builtby-hariAI project cover](docs/visuals/project-cover-202612.svg)
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/banner-dark.svg">
   <img alt="Hari Labs" src="docs/banner.svg" width="100%">
